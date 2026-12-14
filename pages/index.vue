@@ -22,10 +22,34 @@ const config = useRuntimeConfig()
 const base = config.app.baseURL
 
 const sites = [
-  { id: 1, title: 'Hundred Islands', description: 'Alaminos, Pangasinan', image: `${base}alaminos.webp` },
-  { id: 2, title: 'Bolinao Lighthouse', description: 'Bolinao, Pangasinan', image: `${base}bolinao.webp` },
-  { id: 3, title: 'Balungao Hot Spring', description: 'Balungao, Pangasinan', image: `${base}balungao.webp` },
-  { id: 4, title: 'Dasol Beach', description: 'Dasol, Pangasinan', image: `${base}dasol.webp` },
+  {
+    id: 1,
+    slug: 'hundred-islands',
+    title: 'Hundred Islands',
+    description: 'Alaminos, Pangasinan',
+    image: `${base}alaminos.webp`,
+  },
+  {
+    id: 2,
+    slug: 'bolinao-lighthouse',
+    title: 'Bolinao Lighthouse',
+    description: 'Bolinao, Pangasinan',
+    image: `${base}bolinao.webp`,
+  },
+  {
+    id: 3,
+    slug: 'balungao-hot-spring',
+    title: 'Balungao Hot Spring',
+    description: 'Balungao, Pangasinan',
+    image: `${base}balungao.webp`,
+  },
+  {
+    id: 4,
+    slug: 'dasol-beach',
+    title: 'Dasol Beach',
+    description: 'Dasol, Pangasinan',
+    image: `${base}dasol.webp`,
+  },
 ]
 </script>
 

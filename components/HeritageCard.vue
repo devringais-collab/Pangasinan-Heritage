@@ -6,7 +6,10 @@
     <div class="heritage-card__content">
       <AtomsTypography tag="h3" variant="heading2">{{ title }}</AtomsTypography>
       <AtomsTypography tag="p" variant="body">{{ description }}</AtomsTypography>
-      <AtomsButton variant="secondary">View Details</AtomsButton>
+
+      <NuxtLink :to="`/sites/${slug}`" class="heritage-card__link">
+        <AtomsButton variant="secondary">View Details</AtomsButton>
+      </NuxtLink>
     </div>
   </div>
 </template>
@@ -16,6 +19,7 @@ defineProps({
   title: { type: String, required: true },
   description: { type: String, required: true },
   image: { type: String, required: true },
+  slug: { type: String, required: true },
 })
 </script>
 
@@ -53,5 +57,11 @@ defineProps({
 .heritage-card__content :deep(.btn) {
   margin-top: auto;
   align-self: flex-start;
+}
+.heritage-card__link {
+  text-decoration: none;
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-block;
 }
 </style>

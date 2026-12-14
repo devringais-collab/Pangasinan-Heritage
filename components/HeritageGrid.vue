@@ -2,10 +2,11 @@
   <div class="heritage-grid">
     <HeritageCard
       v-for="site in sites"
-      :key="site.id"
+      :key="site.slug"
       :title="site.title"
       :description="site.description"
       :image="site.image"
+      :slug="site.slug"
     />
   </div>
 </template>

@@ -1,4 +1,4 @@
-// @ts-ignore
+// @ts-nocheck
 export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
   devtools: { enabled: false },
@@ -33,6 +33,18 @@ export default defineNuxtConfig({
   nitro: {
     preset: 'github_pages',
     compressPublicAssets: true,
+    prerender: {
+      crawlLinks: true,
+      routes: [
+        '/',
+        '/sites',
+        '/about',
+        '/sites/hundred-islands',
+        '/sites/bolinao-lighthouse',
+        '/sites/balungao-hot-spring',
+        '/sites/dasol-beach',
+      ],
+    },
   },
   experimental: {
     payloadExtraction: true,
